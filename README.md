@@ -42,3 +42,7 @@ Contributions to this project are welcome. Please fork the repository and submit
 ## License
 
 This project is licensed under the MIT License.
+
+## Ownership
+
+This project is developed by Vinit Kumar Choudhary
